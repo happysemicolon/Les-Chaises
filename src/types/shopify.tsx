@@ -9,6 +9,7 @@ export interface ImageEdge {
 export interface Price {
   amount: string;
   currencyCode: string;
+  
 }
 
 export interface VariantNode {
